@@ -1,0 +1,9 @@
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\client\SensorClient.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\gui\IDSDashboard.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\model\Alert.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\model\Event.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\server\AnalysisServer.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\server\IDSService.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\worker\DetectionEngine.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\worker\WorkerHandler.java
+C:\Users\Empire\Downloads\ids-distribue-swing\ids-project\src\worker\WorkerNode.java
